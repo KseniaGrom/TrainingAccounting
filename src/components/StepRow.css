@@ -1,0 +1,52 @@
+.step-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 14px 20px;
+    align-items: center;
+    border-bottom: 1px solid #f0f4f9;
+    transition: background 0.1s;
+    justify-items: center;
+}
+
+.step-row:last-child {
+    border-bottom: none;
+}
+
+.step-row:hover {
+    background: #fafcfe;
+}
+
+.col-date {
+    font-weight: 500;
+    color: #0b1e2b;
+}
+
+.col-km {
+    text-align: right;
+    padding-right: 20px;
+    font-weight: 500;
+    color: #1f4b5e;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #a0b8c9;
+    cursor: pointer;
+    transition: 0.15s;
+    padding: 4px 8px;
+    border-radius: 8px;
+    line-height: 1;
+    justify-self: center;
+}
+
+.delete-btn:hover {
+    color: #c73b3b;
+    background: #fee8e8;
+    transform: scale(1.1);
+}
+
+.delete-btn:active {
+    transform: scale(0.9);
+}

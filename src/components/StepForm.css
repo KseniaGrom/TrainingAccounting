@@ -1,0 +1,73 @@
+.step-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px 16px;
+    background: #f5f8fc;
+    padding: 16px 20px 20px;
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 150px;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: #3d5b6e;
+}
+
+.form-group input {
+    background: white;
+    border: 1px solid #dde6ef;
+    padding: 10px 16px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.15s;
+    width: 100%;
+}
+
+.form-group input:focus {
+    border-color: #2b7a8c;
+    box-shadow: 0 0 0 3px rgba(43, 122, 140, 0.12);
+}
+
+.add-btn {
+    background: #1f4b5e;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.15s;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.add-btn:hover {
+    background: #143a49;
+    transform: scale(1.02);
+}
+
+.add-btn:active {
+    transform: scale(0.98);
+}
+
+.form-error {
+    width: 100%;
+    color: #c73b3b;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 4px;
+    padding-left: 8px;
+}
